@@ -1,0 +1,5 @@
+{
+  "name": "Mamma Jumbo Shrimp Portal",
+  "description": "Internal portal with Google Authentication restricted to @mammajumboshrimp.com domain.",
+  "requestFramePermissions": []
+}
